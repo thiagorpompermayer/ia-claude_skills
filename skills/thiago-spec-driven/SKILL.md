@@ -126,6 +126,10 @@ Next `NNN` = highest existing `NNN-*` folder + 1, zero-padded to 3 digits.
 > `assets/templates/` and are instantiated directly into each feature folder — never
 > copied into the repo. The **feature registry** is simply the listing of `.specs/NNN-*`
 > folders plus each spec's Status line — there is no separate registry file.
+>
+> **Exception — project `CLAUDE.md`:** the project-level CLAUDE.md template lives at the
+> plugin root (`templates/CLAUDE.md`, sibling to `skills/`), and it *is* instantiated into the
+> target project's root at bootstrap — it is the one template deliberately copied into the repo.
 
 ## Bootstrap (first use in a repo)
 
@@ -140,9 +144,15 @@ On first use in a repo:
    location, schema source path, migrations path, and invariant-location pointers. If the
    project already documents invariants/schema discipline (common), **point to them** instead
    of duplicating. Leave `<...>` placeholders for anything unanswered.
-3. **Create `.specs/`** (empty — feature folders are created per-feature). Do **NOT** copy
+3. **Ensure a root `CLAUDE.md` exists.** If the target project has no `CLAUDE.md`, instantiate
+   it from the plugin's `templates/CLAUDE.md` (plugin root, sibling to `skills/` —
+   `${CLAUDE_PLUGIN_ROOT}/templates/CLAUDE.md`), filling project name, stack, run/test commands,
+   architecture and gotchas from what you already know; leave `<...>` placeholders for the
+   unknown. If a `CLAUDE.md` already exists, **do not overwrite it** — reconcile against it
+   (the existing file wins; surface any conflict instead of silently changing it).
+4. **Create `.specs/`** (empty — feature folders are created per-feature). Do **NOT** copy
    templates into it.
-4. **Start the first feature** at `.specs/001-<slug>/`, with `spec.md` instantiated from
+5. **Start the first feature** at `.specs/001-<slug>/`, with `spec.md` instantiated from
    `assets/templates/SPEC_TEMPLATE.md`.
 
 ---
