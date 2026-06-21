@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "thiago",
+  "owner": {
+    "name": "Thiago Pompermayer",
+    "url": "https://github.com/thiagorpompermayer"
+  },
+  "metadata": {
+    "description": "Marketplace de skills Thiago para Claude Code — engenharia spec-driven e produtividade.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "thiago",
+      "source": "./",
+      "description": "Spec-Driven Development (thiago-spec-driven) + Prompt Optimizer (thiago-prompt-optimizer).",
+      "version": "0.2.0",
+      "category": "development"
+    }
+  ]
+}

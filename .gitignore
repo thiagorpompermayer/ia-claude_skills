@@ -1,0 +1,11 @@
+thiago-escopo-projeto/assets/*.docx
+*/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.bak
+*.tmp
+*.swp

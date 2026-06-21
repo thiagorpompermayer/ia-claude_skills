@@ -1,0 +1,21 @@
+{
+  "name": "thiago",
+  "version": "0.2.0",
+  "description": "Skills Thiago para criação de projetos no Claude Code: Spec-Driven Development (thiago-spec-driven) e Prompt Optimizer (thiago-prompt-optimizer). A pasta skills/ é auto-descoberta.",
+  "author": {
+    "name": "Thiago Pompermayer",
+    "url": "https://github.com/thiagorpompermayer"
+  },
+  "repository": "https://github.com/thiagorpompermayer/ia-claude_skills",
+  "license": "MIT",
+  "keywords": [
+    "spec-driven",
+    "sdd",
+    "tlc",
+    "prompt-engineering",
+    "python",
+    "automation",
+    "iiot",
+    "thiago"
+  ]
+}
