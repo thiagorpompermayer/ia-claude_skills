@@ -45,8 +45,10 @@ user; default `docs/` if present, else the README) and records that location; (2
 `GOVERNANCE_TEMPLATE.md` into the project docs (a section in `docs/index.md`, a new
 `docs/sdd-governance.md`, or the README), filling project name, docs location,
 schema/migrations paths, and invariant-location pointers (pointing to existing project docs
-rather than duplicating where they already cover it); and (3) creates an empty `.specs/`
-(feature folders are added per-feature). Templates are **not** copied into the repo.
+rather than duplicating where they already cover it); (3) ensures a root `CLAUDE.md` exists,
+instantiating it from the plugin's `templates/CLAUDE.md` if absent (never overwriting an
+existing one — reconcile instead); and (4) creates an empty `.specs/` (feature folders are
+added per-feature). Spec/design/tasks templates are **not** copied into the repo.
 
 ## Phases
 
